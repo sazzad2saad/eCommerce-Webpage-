@@ -1,0 +1,19 @@
+html,
+body {
+  height: auto;
+}
+
+body {
+  min-height: 0;
+  display: block;
+}
+
+main.container {
+  flex: none;
+}
+
+footer {
+  position: static;
+  width: 100%;
+  margin-top: 2rem;
+}/*# sourceMappingURL=styles.css.map */
